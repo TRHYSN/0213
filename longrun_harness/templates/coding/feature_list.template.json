@@ -1,0 +1,52 @@
+{
+  "features": [
+    {
+      "id": "F001_bootstrap_environment",
+      "category": "functional",
+      "description": "项目可通过 init 脚本启动基础开发环境",
+      "steps": [
+        "阅读 init 脚本并确认命令可执行",
+        "执行基础环境检查",
+        "记录成功或失败结果"
+      ],
+      "passes": false,
+      "priority": 100,
+      "tags": [
+        "bootstrap",
+        "environment"
+      ]
+    },
+    {
+      "id": "F002_incremental_session_loop",
+      "category": "functional",
+      "description": "单次会话只推进一个特性，并写入进度与报告",
+      "steps": [
+        "选择最高优先级未完成特性",
+        "执行增量实现",
+        "写入 progress 和 report"
+      ],
+      "passes": false,
+      "priority": 90,
+      "tags": [
+        "incremental",
+        "session"
+      ]
+    },
+    {
+      "id": "F003_quality_gate_and_git_trace",
+      "category": "quality",
+      "description": "会话完成后具备质量门结果与 git 可追溯信息",
+      "steps": [
+        "运行质量门命令",
+        "生成 patch",
+        "提交并记录 commit hash"
+      ],
+      "passes": false,
+      "priority": 80,
+      "tags": [
+        "quality",
+        "git"
+      ]
+    }
+  ]
+}

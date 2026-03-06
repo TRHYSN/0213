@@ -1,0 +1,6 @@
+auto_rollback_on_failure: true
+quality_gate_retries: 1
+quality_gate_timeout_s: 180
+quality_gate_commands:
+  - "python --version"
+webhook_timeout_s: 10
